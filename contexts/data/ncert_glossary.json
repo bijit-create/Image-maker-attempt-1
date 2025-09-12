@@ -1,0 +1,236 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "last_updated": "2024-01-15",
+    "total_terms": 1500,
+    "subjects_covered": ["mathematics", "science", "social_studies", "languages"],
+    "grade_levels": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  },
+  "subjects": {
+    "mathematics": {
+      "critical_terms": {
+        "theorem": {
+          "definition": "A statement that has been proven to be true based on previously established statements and facts",
+          "context": "Used in geometry and advanced mathematics",
+          "examples": ["Pythagoras theorem", "Fundamental theorem of calculus"],
+          "translations": {
+            "hi": "सिद्धांत",
+            "ta": "கோட்பாடு",
+            "te": "సిద్ధాంతం",
+            "kn": "ಸಿದ್ಧಾಂತ",
+            "ml": "സിദ്ധാന്തം"
+          }
+        },
+        "equation": {
+          "definition": "A mathematical statement that asserts the equality of two expressions",
+          "context": "Used in algebra and calculus",
+          "examples": ["2x + 3 = 7", "E = mc²"],
+          "translations": {
+            "hi": "समीकरण",
+            "ta": "சமன்பாடு",
+            "te": "సమీకరణం",
+            "kn": "ಸಮೀಕರಣ",
+            "ml": "സമവാക്യം"
+          }
+        },
+        "function": {
+          "definition": "A relation between a set of inputs and a set of permissible outputs",
+          "context": "Core concept in algebra and calculus",
+          "examples": ["f(x) = x²", "Linear function", "Quadratic function"],
+          "translations": {
+            "hi": "फलन",
+            "ta": "சார்பு",
+            "te": "విధుల్యం",
+            "kn": "ಕಾರ್ಯ",
+            "ml": "ഫങ്ഷൻ"
+          }
+        },
+        "derivative": {
+          "definition": "The rate of change of a function with respect to its variable",
+          "context": "Used in calculus to study rates of change",
+          "examples": ["df/dx", "Velocity as derivative of position"],
+          "translations": {
+            "hi": "व्युत्पन्न",
+            "ta": "வழித்தோன்றல்",
+            "te": "వ్యుత్పన్నం",
+            "kn": "ವ್ಯುತ್ಪನ್ನ",
+            "ml": "ഡെറിവേറ്റീവ്"
+          }
+        }
+      },
+      "common_terms": {
+        "addition": {
+          "definition": "The process of combining two or more numbers to get a total",
+          "translations": {
+            "hi": "जोड़",
+            "ta": "கூட்டல்",
+            "te": "కూడిక",
+            "kn": "ಸೇರ್ಪಡಿಸುವಿಕೆ",
+            "ml": "കൂട്ടൽ"
+          }
+        },
+        "subtraction": {
+          "definition": "The process of taking one number away from another",
+          "translations": {
+            "hi": "घटाव",
+            "ta": "கழித்தல்",
+            "te": "తీసివేత",
+            "kn": "ಕಳೆಯುವಿಕೆ",
+            "ml": "കുറയ്ക്കൽ"
+          }
+        }
+      }
+    },
+    "science": {
+      "critical_terms": {
+        "hypothesis": {
+          "definition": "A proposed explanation for a phenomenon that can be tested",
+          "context": "Used in the scientific method",
+          "examples": ["Null hypothesis", "Alternative hypothesis"],
+          "translations": {
+            "hi": "परिकल्पना",
+            "ta": "ஊகம்",
+            "te": "అంచనా",
+            "kn": "ಅನುಮಾನ",
+            "ml": "അനുമാനം"
+          }
+        },
+        "experiment": {
+          "definition": "A procedure carried out to support or refute a hypothesis",
+          "context": "Core component of scientific investigation",
+          "examples": ["Controlled experiment", "Field experiment"],
+          "translations": {
+            "hi": "प्रयोग",
+            "ta": "சோதனை",
+            "te": "ప్రయోగం",
+            "kn": "ಪ್ರಯೋಗ",
+            "ml": "പരീക്ഷണം"
+          }
+        },
+        "chemical_formula": {
+          "definition": "A way of expressing information about the proportions of atoms that constitute a particular chemical compound",
+          "context": "Used in chemistry to represent molecular composition",
+          "examples": ["H₂O (water)", "CO₂ (carbon dioxide)", "NaCl (salt)"],
+          "translations": {
+            "hi": "रासायनिक सूत्र",
+            "ta": "வேதியியல் சூத்திரம்",
+            "te": "రసాయన ఫార్ములా",
+            "kn": "ರಾಸಾಯನಿಕ ಸೂತ್ರ",
+            "ml": "രാസസൂത്രം"
+          }
+        }
+      },
+      "common_terms": {
+        "atom": {
+          "definition": "The smallest unit of matter that retains the properties of an element",
+          "translations": {
+            "hi": "परमाणु",
+            "ta": "அணு",
+            "te": "పరమాణువు",
+            "kn": "ಪರಮಾಣು",
+            "ml": "അണുവ്"
+          }
+        },
+        "cell": {
+          "definition": "The basic structural and functional unit of all living organisms",
+          "translations": {
+            "hi": "कोशिका",
+            "ta": "செல்",
+            "te": "కణం",
+            "kn": "ಕೋಶ",
+            "ml": "കോശം"
+          }
+        }
+      }
+    },
+    "social_studies": {
+      "critical_terms": {
+        "civilization": {
+          "definition": "A complex society with advanced development in social, cultural, and technological aspects",
+          "context": "Used in history and sociology",
+          "examples": ["Indus Valley Civilization", "Ancient Egyptian Civilization"],
+          "translations": {
+            "hi": "सभ्यता",
+            "ta": "நாகரிகம்",
+            "te": "సంస్కృతి",
+            "kn": "ಸಂಸ್ಕೃತಿ",
+            "ml": "സംസ്കൃതി"
+          }
+        },
+        "democracy": {
+          "definition": "A system of government where the people have the power to elect their leaders",
+          "context": "Political science and governance",
+          "examples": ["Direct democracy", "Representative democracy"],
+          "translations": {
+            "hi": "लोकतंत्र",
+            "ta": "மக்களாட்சி",
+            "te": "ప్రజాస్వామ్యం",
+            "kn": "ಪ್ರಜಾಪ್ರಭುತ್ವ",
+            "ml": "ജനാധിപത്യം"
+          }
+        }
+      }
+    },
+    "languages": {
+      "critical_terms": {
+        "literature": {
+          "definition": "Written works that are considered to have artistic or intellectual value",
+          "context": "Study of written works and their cultural significance",
+          "examples": ["Fiction", "Poetry", "Drama", "Non-fiction"],
+          "translations": {
+            "hi": "साहित्य",
+            "ta": "இலக்கியம்",
+            "te": "సాహిత్యం",
+            "kn": "ಸಾಹಿತ್ಯ",
+            "ml": "സാഹിത്യം"
+          }
+        },
+        "grammar": {
+          "definition": "The set of rules governing the structure of a language",
+          "context": "Linguistic study of language structure",
+          "examples": ["Parts of speech", "Sentence structure", "Tense", "Agreement"],
+          "translations": {
+            "hi": "व्याकरण",
+            "ta": "இலக்கணம்",
+            "te": "వ్యాకరణం",
+            "kn": "ವ್ಯಾಕರಣ",
+            "ml": "വ്യാകരണം"
+          }
+        }
+      }
+    }
+  },
+  "validation_rules": {
+    "exact_match_required": [
+      "theorem",
+      "hypothesis",
+      "chemical_formula",
+      "scientific_method"
+    ],
+    "context_dependent": [
+      "function",
+      "experiment",
+      "civilization"
+    ],
+    "allow_synonyms": [
+      "addition",
+      "subtraction",
+      "atom"
+    ]
+  },
+  "script_specific_rules": {
+    "Devanagari": {
+      "conjunct_forms": "mandatory",
+      "matra_positioning": "traditional",
+      "numeric_system": "Devanagari_specific"
+    },
+    "Tamil": {
+      "combining_marks": "strict",
+      "special_characters": "preserve_all"
+    },
+    "Telugu": {
+      "vattu_forms": "traditional",
+      "combining_marks": "mandatory"
+    }
+  }
+}

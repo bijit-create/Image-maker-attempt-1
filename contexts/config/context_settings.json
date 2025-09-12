@@ -1,0 +1,175 @@
+{
+  "context_engine": {
+    "version": "1.0.0",
+    "max_tokens": 8000,
+    "cache_ttl_seconds": 3600,
+    "compression_enabled": true,
+    "validation_enabled": true
+  },
+  "educational_rules": [
+    "NEVER alter geometric elements during translation",
+    "ALWAYS maintain NCERT glossary compliance",
+    "PRESERVE educational content accuracy 100%",
+    "ENSURE proper Indic script text shaping",
+    "MAINTAIN processing time < 30 seconds",
+    "VALIDATE all translations against quality gates"
+  ],
+  "technical_constraints": {
+    "max_processing_time_seconds": 30,
+    "geometry_preservation_threshold": 0.99,
+    "translation_accuracy_threshold": 0.98,
+    "memory_limit_mb": 2048,
+    "cpu_limit_cores": 2
+  },
+  "file_paths": {
+    "master_context": "contexts/master-context.md",
+    "ncert_glossary": "data/ncert_glossary.json",
+    "quality_gates": "backend/services/quality_gates.py",
+    "translation_service": "backend/services/translation_service.py",
+    "ocr_service": "backend/services/ocr_service.py",
+    "ui_interface": "frontend/components/TranslationInterface.tsx"
+  },
+  "task_types": {
+    "translation": {
+      "priority": "high",
+      "required_files": [
+        "backend/services/translation_service.py",
+        "models/translation/indictrans2/",
+        "data/ncert_glossary.json"
+      ],
+      "context_focus": [
+        "translation_accuracy",
+        "ncert_compliance",
+        "performance_optimization"
+      ]
+    },
+    "ocr": {
+      "priority": "high",
+      "required_files": [
+        "backend/services/ocr_service.py",
+        "backend/services/image_processor.py",
+        "models/ocr/"
+      ],
+      "context_focus": [
+        "text_extraction_accuracy",
+        "multi_script_support",
+        "mathematical_notation"
+      ]
+    },
+    "ui": {
+      "priority": "medium",
+      "required_files": [
+        "frontend/components/TranslationInterface.tsx",
+        "frontend/store/translationStore.ts",
+        "frontend/styles/theme.ts"
+      ],
+      "context_focus": [
+        "user_experience",
+        "accessibility",
+        "responsive_design"
+      ]
+    },
+    "quality": {
+      "priority": "high",
+      "required_files": [
+        "backend/services/quality_gates.py",
+        "tests/",
+        "config/quality_validation.yaml"
+      ],
+      "context_focus": [
+        "quality_assurance",
+        "testing_coverage",
+        "compliance_validation"
+      ]
+    },
+    "infrastructure": {
+      "priority": "medium",
+      "required_files": [
+        "docker/",
+        "kubernetes/",
+        "config/infrastructure/"
+      ],
+      "context_focus": [
+        "scalability",
+        "reliability",
+        "monitoring"
+      ]
+    }
+  },
+  "priority_levels": {
+    "critical": {
+      "weight": 1.0,
+      "description": "Must include - core functionality and compliance",
+      "examples": ["NCERT compliance", "security requirements", "core APIs"]
+    },
+    "important": {
+      "weight": 0.7,
+      "description": "Include if space - key features and integrations",
+      "examples": ["performance optimizations", "error handling", "logging"]
+    },
+    "helpful": {
+      "weight": 0.3,
+      "description": "Optional - documentation and examples",
+      "examples": ["code comments", "README files", "example usage"]
+    }
+  },
+  "language_support": {
+    "primary_languages": ["hi", "en"],
+    "indic_languages": [
+      "hi", "ta", "te", "kn", "ml", "bn", "gu", "mr", "pa", "or", "as", "ur", "sa"
+    ],
+    "script_mapping": {
+      "hi": "Devanagari",
+      "ta": "Tamil",
+      "te": "Telugu",
+      "kn": "Kannada",
+      "ml": "Malayalam",
+      "bn": "Bengali",
+      "gu": "Gujarati",
+      "mr": "Marathi",
+      "pa": "Gurmukhi",
+      "or": "Odia",
+      "as": "Assamese",
+      "ur": "Urdu",
+      "sa": "Sanskrit"
+    }
+  },
+  "quality_gates": {
+    "context_validation": {
+      "ncert_compliance_required": true,
+      "technical_accuracy_check": true,
+      "file_references_validation": true,
+      "token_efficiency_check": true,
+      "educational_requirements_check": true
+    },
+    "thresholds": {
+      "overall_quality_score": 0.85,
+      "token_utilization_max": 0.95,
+      "compression_ratio_target": 3.0,
+      "cache_hit_rate_target": 0.8
+    }
+  },
+  "performance_targets": {
+    "context_assembly_time_ms": 50,
+    "token_utilization_percent": 95,
+    "cache_hit_rate_percent": 80,
+    "compression_ratio": 3.0,
+    "educational_compliance_percent": 100,
+    "geometry_preservation_percent": 99,
+    "script_rendering_quality": "perfect",
+    "processing_speed_seconds": 30
+  },
+  "monitoring": {
+    "metrics_collection": true,
+    "performance_tracking": true,
+    "error_logging": true,
+    "usage_analytics": true,
+    "context_effectiveness_tracking": true
+  },
+  "development_workflow": {
+    "auto_context_loading": true,
+    "context_validation_on_commit": true,
+    "performance_monitoring": true,
+    "continuous_improvement": true
+  }
+}

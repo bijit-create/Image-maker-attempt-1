@@ -1,0 +1,8 @@
+{
+  "original": "samples\\original.svg",
+  "translated": "samples\\translated.svg",
+  "glossary": "docs\\context\\glossary\\ncert_glossary_en_hi.csv",
+  "checked_terms": 3,
+  "missing_or_mismatched": [],
+  "status": "pass"
+}

@@ -1,0 +1,83 @@
+{
+  "name": "@context-engineering/core",
+  "version": "1.0.0",
+  "description": "Context Engineering System for AI-assisted development",
+  "main": "client/index.ts",
+  "types": "types/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint . --ext .ts,.tsx",
+    "test": "jest",
+    "docs": "typedoc",
+    "setup": "node setup.js"
+  },
+  "keywords": [
+    "context-engineering",
+    "ai-assistance",
+    "educational-technology",
+    "typescript",
+    "react",
+    "machine-learning"
+  ],
+  "author": "Context Engineering Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/context-engineering.git"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "dependencies": {
+    "lucide-react": "^0.263.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "eslint": "^8.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "jest": "^29.0.0",
+    "@types/jest": "^29.0.0",
+    "typedoc": "^0.25.0",
+    "ts-node": "^10.9.0"
+  },
+  "files": [
+    "client",
+    "components",
+    "types",
+    "hooks",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "exports": {
+    ".": {
+      "types": "./types/index.ts",
+      "import": "./client/index.ts"
+    },
+    "./client": {
+      "types": "./client/index.ts",
+      "import": "./client/index.ts"
+    },
+    "./components": {
+      "types": "./components/index.ts",
+      "import": "./components/index.ts"
+    },
+    "./types": {
+      "types": "./types/index.ts"
+    },
+    "./hooks": {
+      "types": "./hooks/index.ts",
+      "import": "./hooks/index.ts"
+    }
+  },
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  }
+}

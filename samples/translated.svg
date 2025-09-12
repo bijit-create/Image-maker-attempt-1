@@ -1,0 +1,39 @@
+<svg viewBox="0 0 400 300" width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .text-label { font-family: 'Noto Sans Devanagari', sans-serif; font-size: 14px; fill: #000; }
+      .diagram-element { stroke: #000; stroke-width: 2; fill: none; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f8f9fa"/>
+
+  <!-- Physics diagram: Force and motion -->
+  <g transform="translate(50, 50)">
+    <!-- Block on surface -->
+    <rect id="block" x="100" y="150" width="80" height="40" class="diagram-element" fill="#4a90e2"/>
+    <text x="140" y="175" text-anchor="middle" class="text-label">ब्लॉक</text>
+
+    <!-- Force arrow -->
+    <line id="force-arrow" x1="180" y1="170" x2="250" y2="170" class="diagram-element" stroke="#e74c3c" stroke-width="3" marker-end="url(#arrowhead)"/>
+    <text x="215" y="155" text-anchor="middle" class="text-label">बल (F)</text>
+
+    <!-- Surface -->
+    <line x1="50" y1="210" x2="350" y2="210" class="diagram-element"/>
+    <text x="200" y="235" text-anchor="middle" class="text-label">सतह</text>
+  </g>
+
+  <!-- Mathematical equation -->
+  <g transform="translate(50, 220)">
+    <text x="0" y="20" class="text-label">F = ma</text>
+    <text x="0" y="40" class="text-label">जहाँ F बल है, m द्रव्यमान है, a त्वरण है</text>
+  </g>
+
+  <!-- Arrow marker definition -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#e74c3c"/>
+    </marker>
+  </defs>
+</svg>

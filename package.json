@@ -1,0 +1,66 @@
+{
+  "name": "educational-image-translation",
+  "version": "1.0.0",
+  "description": "Educational Image Translation with NCERT compliance and Indic script support",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "ci:geom": "python scripts/ci/geometry_diff.py artifacts/original.svg artifacts/translated.svg --tolerance 1e-6 --json-report artifacts/geometry_report.json",
+    "ci:gloss": "python scripts/ci/glossary_enforcer.py --glossary docs/context/glossary/ncert_glossary_en_hi.csv --original artifacts/original.svg --translated artifacts/translated.svg --json-report artifacts/glossary_report.json",
+    "test": "vitest run",
+    "build:context": "python scripts/context/build_context_pack.py",
+    "validate:context": "python scripts/context/validate_context_pack.py",
+    "extract:repo": "python scripts/context/extract_repo_map.py",
+    "lint": "eslint . --ext .ts,.tsx",
+    "lint:fix": "eslint . --ext .ts,.tsx --fix"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.17.0",
+    "zustand": "^4.4.6",
+    "lucide-react": "^0.263.0",
+    "clsx": "^2.0.0",
+    "tailwindcss": "^3.3.5",
+    "framer-motion": "^10.16.4",
+    "react-dropzone": "^14.2.3",
+    "react-query": "^3.39.3",
+    "react-hot-toast": "^2.4.1"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.0.0",
+    "@testing-library/jest-dom": "^6.4.2",
+    "@types/react": "^18.2.16",
+    "@types/react-dom": "^18.2.7",
+    "@vitejs/plugin-react": "^4.1.0",
+    "vite": "^4.5.0",
+    "jsdom": "^25.0.0",
+    "typescript": "^5.5.4",
+    "vitest": "^2.0.5",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.31",
+    "eslint": "^8.52.0",
+    "@typescript-eslint/eslint-plugin": "^6.9.1",
+    "@typescript-eslint/parser": "^6.9.1"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "python": ">=3.8.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/educational-image-translation.git"
+  },
+  "keywords": [
+    "education",
+    "translation",
+    "svg",
+    "indic",
+    "ncert",
+    "accessibility"
+  ],
+  "author": "Educational Translation Team",
+  "license": "MIT"
+}
